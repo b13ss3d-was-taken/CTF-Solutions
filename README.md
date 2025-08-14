@@ -1,0 +1,3 @@
+| Challenge Name                                   | Platform      | Category | Difficulty | Challenge Link                                  | Official Solution                                            | Keywords |
+| ------------------------------------------------ | ------------- | -------- | ---------- | ----------------------------------------------- | ------------------------------------------------------------ | -------- |
+| [Only Hacks](./HTB/Web/Only%20Hacks/solution.md) | [HTB](./HTB/) | Web      | Very Easy  | https://app.hackthebox.com/challenges/OnlyHacks | https://app.hackthebox.com/challenges/OnlyHacks/walkthroughs | XSS      |
